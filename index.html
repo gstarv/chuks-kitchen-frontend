@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chuks Kitchen — Home</title>
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages/home.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand__logo">Chuks Kitchen</span>
+      </a>
+
+      <nav class="nav" data-nav>
+        <a class="active" href="index.html">Home</a>
+        <a href="product.html">Explore</a>
+        <a href="cart.html">My Orders</a>
+        <a href="login.html">Account</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary" href="login.html">Login</a>
+        <button class="mobile-menu-btn" type="button" data-menu-btn aria-label="Open menu">
+          <img src="assets/icons/icon-menu.svg" alt="" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>The Heart of Nigerian Home Cooking</h1>
+        <p>Handcrafted with passion, delivered with care.</p>
+        <a class="btn btn-primary" href="product.html">Discover What’s New</a>
+
+        <div class="searchbar" role="search">
+          <input type="search" placeholder="What are you craving for today?" aria-label="Search meals" />
+          <button class="btn btn-ghost" type="button">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Popular Categories</h2>
+
+        <div class="grid-3">
+          <a class="card" href="product.html">
+            <img class="card__img" src="assets/images/category-jollof-delights.png" alt="Jollof Delights" />
+            <div class="card__body">
+              <h3 class="card__title">Jollof Delights</h3>
+              <p class="card__text">Signature jollof meals & combos.</p>
+            </div>
+          </a>
+
+          <a class="card" href="product.html">
+            <img class="card__img" src="assets/images/category-swallow-soups.png" alt="Swallow & Soups" />
+            <div class="card__body">
+              <h3 class="card__title">Swallow & Soups</h3>
+              <p class="card__text">Egusi, efo, ogbono and more.</p>
+            </div>
+          </a>
+
+          <a class="card" href="product.html">
+            <img class="card__img" src="assets/images/category-grills-bbq-suya.png" alt="Grills & BBQ" />
+            <div class="card__body">
+              <h3 class="card__title">Grills & BBQ</h3>
+              <p class="card__text">Suya, grilled fish, spicy grills.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="grid-3 tight" style="margin-top: var(--space-6);">
+          <a class="card" href="product.html">
+            <img class="card__img" src="assets/images/category-sweet-treats.png" alt="Sweet Treats" />
+            <div class="card__body">
+              <h3 class="card__title">Sweet Treats</h3>
+              <p class="card__text">Snacks & special treats.</p>
+            </div>
+          </a>
+
+          <a class="card" href="product.html">
+            <img class="card__img" src="assets/images/category-swallow-soups.png" alt="Jollof Delights" />
+            <div class="card__body">
+              <h3 class="card__title">Jollof Delights</h3>
+              <p class="card__text">Our top-selling meals.</p>
+            </div>
+          </a>
+
+          <a class="card" href="product.html">
+            <img class="card__img" src="assets/images/category-grills-bbq-suya.png" alt="Jollof Delights" />
+            <div class="card__body">
+              <h3 class="card__title">Jollof Delights</h3>
+              <p class="card__text">Combos with sides.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--muted);">
+      <div class="container">
+        <h2 class="section-title">Chef’s Specials</h2>
+
+        <div class="specials-grid">
+          <article class="card">
+            <img class="card__img" src="assets/images/special-spicy-tilapia-pepper-soup.png" alt="Spicy Tilapia Pepper Soup" />
+            <div class="card__body">
+              <h3 class="card__title">Spicy Tilapia Pepper Soup</h3>
+              <p class="card__text">Hot, fragrant and spicy.</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;">
+                <span class="price">₦3,500</span>
+                <a class="btn btn-primary" href="product.html">Add to cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__img" src="assets/images/category-jollof-delights.png" alt="Jollof Rice & Fried Chicken" />
+            <div class="card__body">
+              <h3 class="card__title">Jollof Rice & Fried Chicken</h3>
+              <p class="card__text">With plantain & extra pepper sauce.</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;">
+                <span class="price">₦3,200</span>
+                <a class="btn btn-primary" href="product.html">Add to cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card__img" src="assets/images/category-jollof-delights.png" alt="Egusi Soup & Pounded Yam" />
+            <div class="card__body">
+              <h3 class="card__title">Egusi Soup & Pounded Yam</h3>
+              <p class="card__text">Rich egusi with assorted meat.</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;">
+                <span class="price">₦3,500</span>
+                <a class="btn btn-primary" href="product.html">Add to cart</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="promoSection">
+      <div class="container promoContent">
+          <div>
+            <h2>Introducing Our New Menu Additions!</h2>
+            <p>Explore exciting new dishes, crafted with the freshest ingredients and authentic Nigerian flavors. Limited time offer!</p>
+            <a class="btn btn-primary" href="product.html">Discover what’s new</a>
+          </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">Chuks Kitchen</h3>
+          <p style="color:rgba(255,255,255,0.85);font-weight:700;margin:0;">
+            Bringing the authentic flavors of Nigerian home cooking to your table, with passion and care.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="product.html">Explore</a>
+          <a href="cart.html">My Order</a>
+          <a href="login.html">Account</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">Contact Us</h3>
+          <a href="tel:+2348012345678">+234 801 234 5678</a>
+          <a href="mailto:hello@chukskitchen.com">hello@chukskitchen.com</a>
+          <span style="display:block;color:rgba(255,255,255,0.85);margin-top:.4rem;">123 Taste Blvd, Lagos, Nigeria</span>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">Social</h3>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+
+      <div class="footer-note">© 2024 Chuks Kitchen. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

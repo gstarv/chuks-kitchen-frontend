@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuks Kitchen — Login</title>
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages/auth.css" />
+</head>
+
+<body>
+  <main class="auth">
+    <!-- Left (image panel) -->
+    <section class="auth__media" aria-label="Chuks Kitchen promo image">
+      <div class="auth__overlay"></div>
+
+      <div class="auth__brand">
+        <h1 class="auth__headline">Chuks Kitchen</h1>
+        <p class="auth__subhead">
+          Your journey to delicious, authentic Nigerian meals starts here. Sign up or log in to order your favorites today!
+        </p>
+      </div>
+    </section>
+
+    <!-- Right (form panel) -->
+    <section class="auth__panel" aria-label="Login form">
+      <div class="auth__panel-inner">
+        <div class="auth__logo">Chuks Kitchen</div>
+        <h2 class="auth__title">Login your Account</h2>
+
+        <form class="auth__form" action="#" method="post" novalidate>
+          <!-- Email / Phone -->
+          <label class="field">
+            <span class="field__label">Email or phone number</span>
+            <span class="field__control">
+              <img class="field__icon" src="assets/icons/icon-mail.svg" alt="" aria-hidden="true" />
+              <input class="field__input" type="text" name="identifier" placeholder="name@gmail.com" autocomplete="username" />
+            </span>
+          </label>
+
+          <!-- Password -->
+          <label class="field">
+            <span class="field__label">Password</span>
+            <span class="field__control">
+              <img class="field__icon" src="assets/icons/icon-lock.svg" alt="" aria-hidden="true" />
+              <input class="field__input" id="loginPassword" type="password" name="password" placeholder="******" autocomplete="current-password" />
+              <button class="field__icon-btn" type="button" data-toggle-password="#loginPassword" aria-label="Show password">
+                <img class="field__icon" src="assets/icons/icon-eye.svg" alt="" aria-hidden="true" />
+              </button>
+            </span>
+          </label>
+
+          <div class="auth__meta">
+            <a class="auth__link" href="#">Forgot Password?</a>
+          </div>
+
+          <button class="btn btn--primary btn--block" type="submit">Continue</button>
+
+          <div class="auth__divider">
+            <span>Or continue with</span>
+          </div>
+
+          <button class="btn btn--outline btn--block" type="button">
+            <img class="btn__icon" src="assets/icons/icons-google.svg" alt="" aria-hidden="true" />
+            Continue with Google
+          </button>
+
+          <button class="btn btn--outline btn--block" type="button">
+            <img class="btn__icon" src="assets/icons/apple.svg" alt="" aria-hidden="true" />
+            Continue with Apple
+          </button>
+
+          <p class="auth__switch">
+            Don’t have an account?
+            <a class="auth__link" href="signup.html">Create an account</a>
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (same style as UI) -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__col">
+        <div class="site-footer__logo">Chuks Kitchen</div>
+        <p class="site-footer__text">
+          Bringing the authentic flavors of Nigerian home cooking to your table, with passion and care.
+        </p>
+        <p class="site-footer__copy">© 2020 Lift Media. All rights reserved.</p>
+      </div>
+
+      <div class="site-footer__col">
+        <h3 class="site-footer__title">Quick Links</h3>
+        <ul class="site-footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Explore</a></li>
+          <li><a href="cart.html">My Order</a></li>
+          <li><a href="login.html">Account</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col" id="contact">
+        <h3 class="site-footer__title">Contact Us</h3>
+        <ul class="site-footer__list">
+          <li><a href="tel:+2348012345678">+234 801 234 5678</a></li>
+          <li><a href="mailto:hello@chukskitchen.com">hello@chukskitchen.com</a></li>
+          <li>123 Taste Blvd, Lagos, Nigeria</li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col">
+        <ul class="site-footer__social">
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <button class="to-top" type="button" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+      ↑
+    </button>
+  </footer>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

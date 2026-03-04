@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chuks Kitchen — Cart</title>
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages/cart.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand__logo">Chuks Kitchen</span>
+      </a>
+
+      <nav class="nav" data-nav>
+        <a href="index.html">Home</a>
+        <a href="product.html">Explore</a>
+        <a class="active" href="cart.html">My Orders</a>
+        <a href="login.html">Account</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary" href="login.html">Login</a>
+        <button class="mobile-menu-btn" type="button" data-menu-btn aria-label="Open menu">
+          <img src="assets/icons/icon-menu.svg" alt="" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container cart-wrap">
+    <div class="cart-panel">
+      <h1 class="cart-title">Your Cart</h1>
+
+      <div data-cart-list></div>
+
+      <a href="product.html" style="display:inline-flex;gap:.6rem;align-items:center;color:var(--link);font-weight:900;">
+        + Add more items from Chuks Kitchen
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">Chuks Kitchen</h3>
+          <p style="color:rgba(255,255,255,0.85);font-weight:700;margin:0;">
+            Bringing the authentic flavors of Nigerian home cooking to your table, with passion and care.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="product.html">Explore</a>
+          <a href="cart.html">My Order</a>
+          <a href="login.html">Account</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">Contact Us</h3>
+          <a href="tel:+2348012345678">+234 801 234 5678</a>
+          <a href="mailto:hello@chukskitchen.com">hello@chukskitchen.com</a>
+          <span style="display:block;color:rgba(255,255,255,0.85);margin-top:.4rem;">123 Taste Blvd, Lagos, Nigeria</span>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">Social</h3>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+
+      <div class="footer-note">© 2024 Chuks Kitchen. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

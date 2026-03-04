@@ -1,0 +1,89 @@
+/* Home page */
+.hero{
+  position: relative;
+  min-height: 440px;
+  display:flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.55), rgba(0,0,0,0.18)),
+    url("../../assets/images/hero-home-table-spread.png") center/cover no-repeat;
+  color: #fff;
+}
+.hero .container{
+  padding: var(--space-12) 0;
+}
+.hero h1{
+  margin: 0 0 .6rem;
+  font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+  font-weight: 950;
+}
+.hero p{
+  margin: 0 0 1rem;
+  max-width: 560px;
+  color: rgba(255,255,255,0.88);
+  font-weight: 600;
+}
+.searchbar{
+  display:flex;
+  gap: .6rem;
+  margin-top: 1.1rem;
+  background: rgba(255,255,255,0.92);
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: .7rem;
+  border-radius: 16px;
+  width: min(720px, 100%);
+}
+.searchbar input{
+  border:0;
+  outline:0;
+  background: transparent;
+  width: 100%;
+  font-weight: 700;
+}
+
+.grid-3{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+.grid-3.tight{ gap: var(--space-5); }
+
+@media (max-width: 900px){
+  .grid-3{ grid-template-columns: 1fr; }
+}
+
+.specials-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+@media (max-width: 900px){
+  .specials-grid{ grid-template-columns: 1fr; }
+}
+
+.promoSection{
+  width: 100%;
+  /* position: relative; */
+  min-height: 320px;
+  display:flex;
+  align-items:center;
+  /* border-radius: var(--radius-lg);
+  overflow:hidden; */
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.62), rgba(0,0,0,0.12)),
+    url("../../assets/images/promo-new-menu-jollof-plantain.png") center/cover no-repeat;
+  color:#fff;
+  /* padding: 4rem 0; */
+}
+.promoContent h2{ 
+  margin: 0 0 .6rem; 
+  font-size: 1.9rem;
+  font-weight: 950;
+}
+
+.promoContent p{ 
+  margin: 0 0 1rem;
+  /* font-size: 1.9rem; */
+  max-width: 640px;
+  color: rgba(255,255,255,0.88);
+  font-weight: 600; }

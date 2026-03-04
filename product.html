@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chuks Kitchen — Product</title>
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages/product.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand__logo">Chuks Kitchen</span>
+      </a>
+
+      <nav class="nav" data-nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="product.html">Explore</a>
+        <a href="cart.html">My Orders</a>
+        <a href="login.html">Account</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary" href="login.html">Login</a>
+        <button class="mobile-menu-btn" type="button" data-menu-btn aria-label="Open menu">
+          <img src="assets/icons/icon-menu.svg" alt="" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container product-wrap">
+    <section class="product-panel">
+      <div class="product-image">
+        <img src="assets/images/promo-new-menu-jollof-plantain.png" alt="Jollof Rice with Fried Chicken" />
+      </div>
+
+      <div class="product-content">
+        <h1>Jollof Rice with Fried Chicken</h1>
+        <div class="price" style="font-size:1.25rem;">₦2,800</div>
+
+        <p class="product-desc">
+          Our signature Jollof rice, cooked to perfection with aromatic spices, served with juicy, golden-fried chicken.
+          A classic Nigerian comfort food, rich in flavor and satisfying.
+        </p>
+
+        <div class="tag-row">
+          <span class="tag">Mildly spicy</span>
+          <span class="tag">Vegetarian option available</span>
+          <a class="tag" href="#" style="color:var(--link);">View Allergies</a>
+        </div>
+
+        <div class="option-group">
+          <p class="option-title">Choose Your Protein</p>
+
+          <div class="option">
+            <label><input type="radio" name="protein" checked> Fried Chicken</label>
+            <small>(Default)</small>
+          </div>
+
+          <div class="option">
+            <label><input type="radio" name="protein"> Grilled Fish</label>
+            <small>+₦500</small>
+          </div>
+
+          <div class="option">
+            <label><input type="radio" name="protein"> Beef</label>
+            <small>+₦700</small>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <p class="option-title">Extra Sides (Optional)</p>
+
+          <div class="option">
+            <label><input type="checkbox"> Fried Plantain</label>
+            <small>+₦700</small>
+          </div>
+
+          <div class="option">
+            <label><input type="checkbox"> Coleslaw</label>
+            <small>+₦500</small>
+          </div>
+
+          <div class="option">
+            <label><input type="checkbox"> Extra Pepper Sauce</label>
+            <small>+₦300</small>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <p class="option-title">Special Instructions</p>
+          <textarea placeholder="E.g no onion, food is too spicy..."></textarea>
+        </div>
+
+        <button class="btn btn-primary" style="width:100%;" type="button" data-add-to-cart>
+          Add to cart
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">Chuks Kitchen</h3>
+          <p style="color:rgba(255,255,255,0.85);font-weight:700;margin:0;">
+            Bringing the authentic flavors of Nigerian home cooking to your table, with passion and care.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="product.html">Explore</a>
+          <a href="cart.html">My Order</a>
+          <a href="login.html">Account</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">Contact Us</h3>
+          <a href="tel:+2348012345678">+234 801 234 5678</a>
+          <a href="mailto:hello@chukskitchen.com">hello@chukskitchen.com</a>
+          <span style="display:block;color:rgba(255,255,255,0.85);margin-top:.4rem;">123 Taste Blvd, Lagos, Nigeria</span>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-title">Social</h3>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+
+      <div class="footer-note">© 2024 Chuks Kitchen. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

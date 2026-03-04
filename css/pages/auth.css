@@ -1,0 +1,377 @@
+/* ===========================
+   AUTH PAGES (login/signup)
+   =========================== */
+
+:root {
+  --brand: #f57c00;
+  --brown: #4a2f27;
+  --panel-bg: #ffffff;
+  --page-bg: #f6f7f9;
+  --text: #1d1d1f;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Page base */
+body {
+  background: var(--page-bg);
+  color: var(--text);
+}
+
+/* Layout wrapper */
+.auth {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: stretch;
+}
+
+/* Left media */
+.auth__media {
+  position: relative;
+  background-image: url("../../assets/images/auth-family-dinner.png");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  min-height: 540px;
+}
+
+/* Orange overlay like your UI */
+.auth__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(245, 124, 0, 0.72);
+}
+
+.auth__brand {
+  position: absolute;
+  left: clamp(20px, 5vw, 56px);
+  right: clamp(20px, 5vw, 56px);
+  bottom: 22%;
+  color: #fff;
+  z-index: 1;
+}
+
+.auth__headline {
+  font-size: clamp(32px, 4vw, 54px);
+  line-height: 1.05;
+  margin: 0 0 10px;
+  font-weight: 800;
+}
+
+.auth__subhead {
+  margin: 0;
+  max-width: 520px;
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* Right panel */
+.auth__panel {
+  background: var(--panel-bg);
+  display: grid;
+  place-items: center;
+  padding: 40px 18px;
+}
+
+.auth__panel-inner {
+  width: 100%;
+  max-width: 520px;
+}
+
+.auth__logo {
+  text-align: center;
+  color: var(--brand);
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 10px;
+  font-family: "Georgia", serif; /* mimic the script-ish logo feel */
+  letter-spacing: 0.2px;
+}
+
+.auth__title {
+  text-align: center;
+  font-size: 22px;
+  margin: 0 0 22px;
+  font-weight: 700;
+}
+
+/* Form */
+.auth__form {
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field__label {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.field__control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  padding: 0 12px;
+  height: 54px;
+}
+
+.field__control:focus-within {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.25);
+}
+
+.field__icon {
+  width: 18px;
+  height: 18px;
+  opacity: 0.75;
+  flex: 0 0 auto;
+}
+
+.field__input {
+  border: 0;
+  outline: none;
+  width: 100%;
+  height: 100%;
+  padding: 0 10px;
+  font-size: 15px;
+  background: transparent;
+}
+
+.field__icon-btn {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.auth__meta {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -4px;
+}
+
+.auth__link {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.auth__link:hover {
+  text-decoration: underline;
+}
+
+/* Buttons (minimal if your components.css already has .btn) */
+.btn {
+  border-radius: 10px;
+  height: 54px;
+  border: 1px solid transparent;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn--block {
+  width: 100%;
+}
+
+.btn--primary {
+  background: var(--brand);
+  color: #fff;
+}
+
+.btn--primary:hover {
+  filter: brightness(0.98);
+}
+
+.btn--outline {
+  background: #fff;
+  border-color: var(--border);
+  color: #111827;
+}
+
+.btn--outline:hover {
+  background: #fafafa;
+}
+
+.btn__icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Divider */
+.auth__divider {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 14px;
+  color: var(--muted);
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+.auth__divider::before,
+.auth__divider::after {
+  content: "";
+  height: 1px;
+  background: var(--border);
+}
+
+/* Switch text */
+.auth__switch {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+
+/* Checkbox */
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.check__input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.check__box {
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: #fff;
+  flex: 0 0 auto;
+  margin-top: 2px;
+  position: relative;
+}
+
+.check__input:checked + .check__box {
+  background: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.check__input:checked + .check__box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../../assets/icons/check.svg") center / 12px 12px no-repeat;
+}
+
+.check__text a {
+  font-weight: 600;
+}
+
+/* Footer (match your brown footer) */
+.site-footer {
+  background: var(--brown);
+  color: #f3f4f6;
+  position: relative;
+}
+
+.site-footer__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 44px 18px 28px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr 1fr 0.7fr;
+  gap: 28px;
+}
+
+.site-footer__logo {
+  color: var(--brand);
+  font-family: "Georgia", serif;
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.site-footer__text {
+  margin: 0 0 14px;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.site-footer__copy {
+  margin: 0;
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+.site-footer__title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 700;
+  opacity: 0.95;
+}
+
+.site-footer__list,
+.site-footer__social {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.site-footer a {
+  color: #f3f4f6;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+  opacity: 1;
+}
+
+.to-top {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 0;
+  background: #1d4ed8;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Responsive: Mobile becomes single column like your phone UI */
+@media (max-width: 900px) {
+  .auth {
+    grid-template-columns: 1fr;
+  }
+
+  .auth__media {
+    display: none; /* phone UI is form-focused */
+  }
+
+  .auth__panel {
+    min-height: 100vh;
+  }
+
+  .site-footer__inner {
+    grid-template-columns: 1fr;
+  }
+}
